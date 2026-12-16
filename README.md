@@ -36,3 +36,13 @@ full round, and checks Top 5 persistence across reload.
 
 All art and sound are generated in code (canvas + WebAudio synth). No Riot
 IP, no Cloud9 logos, no copied assets.
+
+## Play it / watch it
+- Live demo: https://lembang78.github.io/clutch/
+- Demo video: https://youtu.be/h1-NRI5dpyk
+- Verified: `npm run build` clean, Playwright smoke test 20/20 passing, zero console errors.
+
+## What's Next
+- Booth mode: attract screen, one-button restart, and a daily Top 5 that resets for each event day.
+- Touch controls so the game runs on a booth tablet, not just mouse/keyboard.
+- A second difficulty tier for returning players who already topped the board.
